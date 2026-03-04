@@ -1,0 +1,5 @@
+tempo= int(input("Tempo de percuso: "))
+Velocidade= int(input("Velocidade media: "))
+Km= (tempo*Velocidade)
+litros_gastos= (Km/12)
+print("Litros gastos: ", litros_gastos)
